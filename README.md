@@ -1,5 +1,7 @@
 # pi clock
 
+[Go to the nicely rendered website](https://richelbilderbeek.github.io/pi_clock/).
+
 Redirect page to my Pi Clocks:
 
  * [MinimalPiClock](https://github.com/richelbilderbeek/MinimalPiClock)
