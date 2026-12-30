@@ -6,6 +6,8 @@ Redirect page to my Pi Clocks:
  * [NeoPixelPiClock](https://github.com/richelbilderbeek/NeoPixelPiClock)
  * [RgbLedPiClock](https://github.com/richelbilderbeek/RgbLedPiClock)
 
+The parts needed are at [the parts list](parts_list.md).
+
 
 ## Source code
 
